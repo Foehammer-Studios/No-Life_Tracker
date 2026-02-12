@@ -137,8 +137,16 @@ We are open to feedback on making this software as innovative as possible while 
 | UI Virtualisation | VirtualizingWrapPanel |
 
 ## Screenshots
-
-<!-- Add screenshots here -->
+<img width="1200" height="800" alt="1" src="https://github.com/user-attachments/assets/985ea2f4-86bb-4b23-8594-2eec21a52323" />
+<img width="1200" height="800" alt="2" src="https://github.com/user-attachments/assets/fd7c32af-7d1f-44df-858b-da65a1d830cd" />
+<img width="1200" height="807" alt="3" src="https://github.com/user-attachments/assets/11918a52-0f6b-47ac-8d70-89feecaebef9" />
+<img width="1199" height="800" alt="4" src="https://github.com/user-attachments/assets/cef85900-8471-4453-8cdf-fb8a774173dc" />
+<img width="1200" height="807" alt="5" src="https://github.com/user-attachments/assets/ee1bafd5-118c-4f5d-b87c-33955e0a89a3" />
+<img width="1199" height="800" alt="6" src="https://github.com/user-attachments/assets/46c88ed7-f32e-4866-919b-460cd5f46390" />
+<img width="1199" height="800" alt="7" src="https://github.com/user-attachments/assets/2830f752-c1e6-4652-b96b-22ee6e8a8618" />
+<img width="620" height="680" alt="8" src="https://github.com/user-attachments/assets/4025cb14-108d-482a-a15c-1df323ff8a28" />
+<img width="620" height="680" alt="9" src="https://github.com/user-attachments/assets/65cb18e7-fd7a-4118-af72-6f5019c386ff" />
+<img width="620" height="680" alt="10" src="https://github.com/user-attachments/assets/7fcb5659-7e36-4a5a-b1a5-72227fdc2b36" />
 
 ## Licence
 
@@ -147,3 +155,4 @@ Copyright (c) 2026 Foehammer Studios Ltd. All rights reserved.
   This software is provided free of charge for personal and commercial use.
   You may not modify, reverse-engineer, or redistribute this software
   without prior written permission from the copyright holder.
+
